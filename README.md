@@ -89,7 +89,7 @@ NestJS, TypeScript, PostgreSQL, TypeORM, WebSocket Gateway, Docker
 ### 👤 Author — Open for Remote
 
 **Dedi Kusniadi — Senior Frontend Engineer | 13+ Years**  
-Ex-Axiata Digital Labs (2020-2023)
+Ex-Axiata Digital Labs Aug 2020 - Mar 2026
 
 - Portfolio: https://www.dedikusniadi.my.id/
 - LinkedIn: https://www.linkedin.com/in/dedi-kusniadi/
